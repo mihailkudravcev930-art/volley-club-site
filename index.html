@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волейбольный кружок | Школьная секция</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Школьный волейбольный кружок</h1>
+            <p></p>
+            <a href="#schedule" class="button">Расписание тренировок</a>
+        </div>
+    </header>
+
+    <!-- О КЛУБЕ -->
+    <section class="about">
+        <h2>О нас</h2>
+        <p>Наш волейбольный кружок — это дружная команда, которая тренируется круглый год. Мы участвуем в районных и городских соревнованиях, ездим на турниры и просто любим волейбол. У нас нет отбора: приходить могут и новички, и опытные игроки.</p>
+    </section>
+
+    <!-- РАСПИСАНИЕ -->
+    <section id="schedule" class="schedule">
+        <h2>Расписание тренировок</h2>
+        <div class="schedule-card">
+            <table>
+                <tr>
+                    <th>День</th>
+                    <th>Время</th>
+                    <th>Зал</th>
+                </tr>
+                <tr>
+                    <td>Вторник</td>
+                    <td>18:00 - 20:00</td>
+                    <td>Школьный спортзал</td>
+                </tr>
+                <tr>
+                    <td>Четверг</td>
+                    <td>18:00 - 20:00</td>
+                    <td>Школьный спортзал</td>
+                </tr>   
+            </table>
+            <p class="note">* С собой иметь спортивную форму и сменную обувь.</p>
+        </div>
+    </section>
+
+    <!-- ГАЛЕРЕЯ (СЛАЙДЕР) -->
+    <section class="gallery">
+        <h2>Наши моменты</h2>
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slides">
+                    <!-- Здесь будут фотографии. Замените на свои -->
+                    <div class="slide">
+                        <img src="images/pobeda1.jpg" alt="Победа">
+                    </div>
+                    <div class="slide">
+                        <img src="images/komanda2.jpg" alt="Команда2">
+                    </div>
+                    <div class="slide">
+                        <img src="images/komanda1.jpg" alt="Команда1">
+                    </div>
+                    <div class="slide">
+                        <img src="images/sorevydruzh1.jpg" alt="Дружеские соревнования между командой">
+                    </div>
+                    <div class="slide">
+                        <img src="images/nagrada1.jpg" alt="Награда">
+                    </div>
+                    <div class="slide">
+                        <img src="images/osnova1.jpg" alt="Основа1">
+                    </div>
+                    <!-- Добавляйте новые слайды по этому образцу -->
+                </div>
+            </div>
+            
+            <!-- Кнопки навигации (стрелки) -->
+            <button class="slider-btn prev">&#10094;</button>
+            <button class="slider-btn next">&#10095;</button>
+            
+            <!-- Точки для навигации -->
+            <div class="dots-container"></div>
+        </div>
+    </section>
+
+    <!-- ТРЕНЕР -->
+    <section class="coach">
+        <h2>Наш тренер</h2>
+        <div class="coach-info">
+            <img src="images/trener1.jpg" alt="Фото тренера" class="coach-photo">
+            <div class="coach-text">
+                <h3>Канафин Радик Касымович</h3>
+                <p>Тренер-преподаватель</p> 
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ (только название школы) -->
+    <footer class="contacts">
+        <h2>Присоединяйся!</h2>
+        <div class="school-name">
+            <p>МБОУ "Аксубаевская СОШ №3" АМР РТ</p>
+        </div>
+        <p class="copyright">© Школьный волейбольный кружок, 2026</p>
+    </footer>
+
+    <!-- Подключаем скрипт слайдера -->
+    <script src="slider.js"></script>
+</body>
+</html>
